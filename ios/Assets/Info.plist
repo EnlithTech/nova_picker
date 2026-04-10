@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+    <!-- ─── Photo Library ─────────────────────────────────────── -->
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>
+        $(PRODUCT_NAME) needs access to your photo library
+        so you can pick images and videos.
+    </string>
+
+    <!-- ─── iOS 14+ limited / add-only access ─────────────────── -->
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>
+        $(PRODUCT_NAME) needs permission to save captured
+        photos and videos to your photo library.
+    </string>
+
+    <!-- ─── Camera ────────────────────────────────────────────── -->
+    <key>NSCameraUsageDescription</key>
+    <string>
+        $(PRODUCT_NAME) needs access to your camera
+        so you can capture photos and videos.
+    </string>
+
+    <!-- ─── Microphone (video recording) ──────────────────────── -->
+    <key>NSMicrophoneUsageDescription</key>
+    <string>
+        $(PRODUCT_NAME) needs access to your microphone
+        so you can record video with audio.
+    </string>
+
+</dict>
+</plist>

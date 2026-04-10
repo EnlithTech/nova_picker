@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-path name="nova_external" path="." />
+    <external-cache-path name="nova_external_cache" path="." />
+    <cache-path name="nova_cache" path="." />
+    <files-path name="nova_files" path="." />
+</paths>
